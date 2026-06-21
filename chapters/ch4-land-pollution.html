@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ch 4: Land Pollution & GIS | Ask2Learn ESCI-201</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="../index.html" class="navbar-brand"><div class="brand-logo">A2L</div><span class="brand-name">Ask2Learn</span></a>
+    <ul class="navbar-nav">
+      <li><a href="../index.html" class="nav-link">🏠 Home</a></li>
+      <li><a href="ch1-environment.html" class="nav-link active">📚 Chapters</a></li>
+      <li><a href="../short-questions/short-q.html" class="nav-link">✍️ Short Qs</a></li>
+      <li><a href="../long-questions/long-q.html" class="nav-link">📝 Long Qs</a></li>
+      <li><a href="../mcqs/mcqs.html" class="nav-link">🎯 MCQs</a></li>
+    </ul>
+  </nav>
+
+  <div class="section" style="padding-bottom:0;">
+    <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><span>Chapters</span><span>›</span><span style="color:var(--glow-accent);">Chapter 4</span></div>
+    <div class="course-badge" style="margin-bottom:1rem;">📘 Chapter 04 · Land Pollution, GIS & Population</div>
+    <h1 class="font-display" style="font-size:clamp(1.5rem,4vw,2.3rem);font-weight:700;line-height:1.2;margin-bottom:0.7rem;">Land Pollution, <span style="background:linear-gradient(135deg,#A855F7,#C084FC);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Remote Sensing & GIS</span></h1>
+  </div>
+
+  <section class="section" style="padding-top:0.5rem;">
+    <div class="section-header"><div class="section-icon">🗑️</div><div><div class="section-title">4.1 Solid Waste Management</div></div></div>
+    <div class="highlight-box definition">
+      <strong>📖 Definition</strong>
+      Solid waste includes any discarded material that is not liquid or gas. It comes from households, industries, hospitals, and agricultural activities.
+    </div>
+    <div class="diagram-box mb-3">
+      <h3 class="font-display" style="text-align:center;font-size:0.9rem;margin-bottom:1.5rem;">Solid Waste Hierarchy (Best → Worst)</h3>
+      <div style="text-align:center;">
+        <div class="flow-node highlight" style="max-width:240px;margin:0 auto 0.4rem;">♻️ PREVENTION<br><small>Reduce waste generation</small></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node" style="max-width:240px;margin:0 auto 0.4rem;">🔄 REUSE<br><small>Use items again</small></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node" style="max-width:240px;margin:0 auto 0.4rem;">♻️ RECYCLING<br><small>Convert waste to raw material</small></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node" style="max-width:240px;margin:0 auto 0.4rem;">🔥 RECOVERY (Energy)<br><small>Incineration for energy</small></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node" style="max-width:240px;margin:0 auto;border-color:rgba(239,68,68,0.4);color:#FCA5A5;">🏔️ LANDFILL / DISPOSAL<br><small>Last resort</small></div>
+      </div>
+    </div>
+    <div class="table-wrapper">
+      <table>
+        <thead><tr><th>Disposal Method</th><th>Description</th><th>Pros</th><th>Cons</th></tr></thead>
+        <tbody>
+          <tr><td>Sanitary Landfill</td><td>Controlled burial in lined sites</td><td>Cost-effective</td><td>Leachate, methane, land use</td></tr>
+          <tr><td>Incineration</td><td>High-temp burning of waste</td><td>Volume reduction (90%), energy recovery</td><td>Air pollutants, dioxins, cost</td></tr>
+          <tr><td>Composting</td><td>Biological decomposition of organics</td><td>Produces fertiliser</td><td>Only for biodegradable waste</td></tr>
+          <tr><td>Recycling</td><td>Material recovery for reuse</td><td>Conserves resources</td><td>Sorting needed, limited materials</td></tr>
+          <tr><td>Open Dumping</td><td>Uncontrolled disposal</td><td>Cheapest</td><td>Contamination, disease vector</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="section-header"><div class="section-icon">🛰️</div><div><div class="section-title">4.2 Remote Sensing & GIS in Environmental Science</div></div></div>
+    <div class="highlight-box definition">
+      <strong>📖 Remote Sensing</strong>
+      The acquisition of information about an object or phenomenon without physical contact. Uses satellites and aircraft to monitor Earth's surface.
+    </div>
+    <div class="highlight-box definition" style="margin-top:0.5rem;">
+      <strong>📖 GIS (Geographic Information System)</strong>
+      A computer system for capturing, storing, checking, and displaying data related to positions on Earth's surface.
+    </div>
+    <div class="card-grid card-grid-3 mt-2">
+      <div class="card"><h3 class="font-display" style="font-size:0.88rem;margin-bottom:0.5rem;color:var(--text-primary);">🛰️ Deforestation Monitoring</h3><p class="text-sm text-muted">Satellite imagery tracks forest cover loss. NDVI (Normalized Difference Vegetation Index) measures vegetation health.</p></div>
+      <div class="card"><h3 class="font-display" style="font-size:0.88rem;margin-bottom:0.5rem;color:var(--text-primary);">🏭 Pollution Mapping</h3><p class="text-sm text-muted">Identify pollution hotspots · Map industrial zones · Monitor oil spills · Track smog distribution</p></div>
+      <div class="card"><h3 class="font-display" style="font-size:0.88rem;margin-bottom:0.5rem;color:var(--text-primary);">🌊 Flood Management</h3><p class="text-sm text-muted">Map flood-prone areas · Monitor river courses · Plan evacuation routes · Post-disaster assessment</p></div>
+      <div class="card"><h3 class="font-display" style="font-size:0.88rem;margin-bottom:0.5rem;color:var(--text-primary);">🌾 Agricultural Monitoring</h3><p class="text-sm text-muted">Crop health assessment · Soil moisture monitoring · Yield prediction · Drought detection</p></div>
+      <div class="card"><h3 class="font-display" style="font-size:0.88rem;margin-bottom:0.5rem;color:var(--text-primary);">🧊 Climate Change Tracking</h3><p class="text-sm text-muted">Monitor glacier retreat · Sea level rise · Arctic ice extent · Urban heat islands</p></div>
+      <div class="card"><h3 class="font-display" style="font-size:0.88rem;margin-bottom:0.5rem;color:var(--text-primary);">🦁 Biodiversity Conservation</h3><p class="text-sm text-muted">Wildlife habitat mapping · Species distribution · Protected area management · Corridor planning</p></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="section-header"><div class="section-icon">👥</div><div><div class="section-title">4.3 Population Planning</div></div></div>
+    <div class="highlight-box important">
+      <strong>⭐ Key Concept</strong>
+      Rapid population growth strains environmental resources. World population reached 8 billion in 2022 and Pakistan's population is ~230 million with 2%+ annual growth rate — one of the world's fastest growing.
+    </div>
+    <div class="card-grid card-grid-2">
+      <div class="card"><h3 class="font-display" style="font-size:0.9rem;margin-bottom:0.7rem;color:var(--text-primary);">🌍 Environmental Impacts of Overpopulation</h3><ul style="font-size:0.82rem;color:var(--text-secondary);padding-left:1rem;line-height:2;"><li>Deforestation for land & fuel</li><li>Water scarcity and competition</li><li>Increased pollution (air, water, land)</li><li>Overexploitation of natural resources</li><li>Urban sprawl and loss of biodiversity</li><li>Food insecurity</li></ul></div>
+      <div class="card"><h3 class="font-display" style="font-size:0.9rem;margin-bottom:0.7rem;color:var(--text-primary);">📋 Population Control Strategies</h3><ul style="font-size:0.82rem;color:var(--text-secondary);padding-left:1rem;line-height:2;"><li>Family planning programmes</li><li>Women's education and empowerment</li><li>Access to contraceptives</li><li>Incentives for smaller families</li><li>Raising age of marriage</li><li>Sustainable development policies</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="divider"></div>
+    <div class="flex-between flex-wrap gap-2">
+      <a href="ch3-water-pollution.html" class="btn btn-ghost">← Chapter 3</a>
+      <a href="ch5-basic-principles.html" class="btn btn-primary">Chapter 5: Basic Principles →</a>
+    </div>
+  </section>
+  <footer class="footer"><p>Made with 💜 by <span class="brand">Ask2Learn</span> &nbsp;·&nbsp; Question • Learn • Grow</p></footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
